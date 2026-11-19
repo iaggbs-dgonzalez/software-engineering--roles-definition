@@ -14,7 +14,7 @@ discipline-specific review.
 ## Overview
 
 QA is responsible for informed quality judgement, not simply executing test cases or increasing
-automation counts. The November 2026 matrix describes eleven competency areas and expects
+automation counts. The maintained matrix incorporates the 2027 training requirements across eleven competency areas and expects
 autonomous proficiency at L3. Performance, accessibility, cloud awareness, and observability
 start at L1 and become part of normal quality decisions as seniority grows.
 
@@ -30,11 +30,35 @@ release-risk conversations. The QA Engineer should be able to explain business i
 the team can act on. Technical assessment belongs with QA leadership and the relevant reviewers;
 a green automation report alone does not demonstrate mature quality ownership.
 
-The November matrix and the May 2026 chapter are distinct source versions. The matrix provides
-the detailed current competency and promotion expectations; the older chapter supplies
-complementary responsibility and soft-skill descriptions. They differ in some supervision
-wording, and the chapter marks L5 calibration as pending. Do not silently combine those
-statements into a new assessment rule; resolve material differences with QA leadership.
+The supplier training requirements for the start of Q1 2027 are reflected directly in the
+[maintained baseline](./quality_assurance_career_path_chapter.md#2027-capability-baseline-and-transition) and every
+level page: QA foundations and design techniques, Gherkin/Xray, strict TypeScript, corporate
+framework practices, API/OpenAPI, K6 validation, and accessibility.
+
+Playwright for web Frontend and Backend API testing is the progressive direction during 2027,
+not an already completed migration. Approved existing Karate/WebdriverIO assets may coexist
+while QA leadership and framework owners coordinate adoption. Product QA primarily contributes
+Backend/API coverage and reusable assets; regression teams primarily orchestrate Frontend
+customer journeys. As a discipline, QA owns functional specifications and E2E validation
+across Frontend and Backend; team allocation determines who executes each agreed journey.
+Development uses those specifications for unit, component, and other non-E2E validation.
+Evidence is assessed in the person's remit and agreed adoption scope.
+
+**Apps*:** native iOS/Android automation tooling, framework integration, and tool-specific
+career criteria are pending definition. Manual app and accessibility validation remain in
+scope; Playwright browser/device emulation is not native-app coverage.
+
+QA defines business performance workloads and can create, execute, and explain basic K6
+scenarios and scripts to understand Development's implementation and verify its alignment with
+QA's request. QA also interprets metrics with Dynatrace. Development retains performance-test
+implementation responsibility, including complex scenarios, at every QA seniority.
+Accessibility covers web, apps, and customer-facing documents
+within the sprint using WCAG 2.2 AA, relevant EN 301 549 requirements, and manual evidence.
+
+The matrix and chapter are maintained revisions, not unchanged historical transcriptions.
+The chapter preserves the May source's responsibility and approval context; the matrix
+provides current technical criteria. The 2027 update does not resolve the historical L5
+approval/calibration warning. Confirm formal promotion decisions with QA leadership.
 
 ## Materials
 
