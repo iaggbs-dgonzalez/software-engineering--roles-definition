@@ -1,58 +1,41 @@
 # Backend Developer · L3 Semi-Senior
 
-[Academy index](../README.md) · [Backend overview](./README.md) ·
-[Previous level](./l2-jr-advanced.md) · [Next level](./l4-ssr-advanced.md)
+[Academy index](../README.md) · [Backend overview](./README.md) · [Previous level: L2](./l2-jr-advanced.md) · [Career-path chapter](./Backend_Java_Career_Path_Chapter.md) · [Next level: L4](./l4-ssr-advanced.md)
 
-## Purpose
+## Purpose and focus
 
-Clarify independent ownership of regular Backend scope and the evidence that distinguishes L3
-from reliable but still guided execution.
+Own regular Backend scope, choose sound solutions, and work independently within the squad. Ownership includes understanding a change, explaining trade-offs, validating behaviour, and communicating residual risk; it does not mean making every decision without collaboration.
 
-## Audience
-
-Product Owner, Product Manager, Delivery Lead, and Technical Lead. Backend Developer, Coach, and
-Mentor use the linked criteria to validate technical judgement.
-
-## Overview
-
-L3 owns regular Backend scope, chooses sound solutions, and works independently within the squad.
-Ownership covers understanding the change, explaining trade-offs, validating behaviour, and
-communicating residual risks. It does not mean making every decision without collaboration.
+**Minimum time in level:** 18 months. This is necessary, not sufficient, for promotion.
 
 ## Product-team context
 
-A representative situation is delivering a business change that spans an API, persistence, and
-an event-driven interaction. The Developer should explain how boundaries, contracts, retries,
-or consistency choices affect the business flow and its failure cases, using technical review
-where necessary. This example illustrates the scope rather than prescribing a mandatory project.
+A representative change may span an API, persistence, and an event-driven interaction. The Developer should explain how boundaries, contracts, retries, or consistency choices affect the business flow and its failure cases, using technical review where appropriate. From L3, community contribution, mentoring, and improvement proposals accompany individual delivery.
 
-Product stakeholders should be able to rely on proactive updates and a reasoned explanation of
-options. Community contribution and mentoring begin to matter alongside individual delivery:
-an improvement that helps the squad avoid a recurring issue is more informative than simply
-finishing another ticket with the same known problem.
+## Technical criteria
 
-## Technical criteria and their delivery relevance
+- **Java & Spring:** Build production-ready Spring Boot services; manage dependencies and exception handling; use reusable patterns.
+- **APIs & Testing:** Apply API First and Code First; use contract and E2E testing; use ArchUnit and Karate in standard cases.
+- **Concurrency & Performance:** Apply concurrency safely; use virtual threads when appropriate; analyse latency and throughput.
+- **Engineering & Security:** Improve design and testability; use Spring Security with OAuth2/JWT; explain technical decisions.
+- **Data, Resilience & AI Literacy:** Control SQL and locking; apply circuit breakers, retries, and Redis; use outbox, idempotency, and eventual consistency.
+- **Architecture & Integration:** Design maintainable boundaries; apply DDD and design patterns; use event-driven flows and listeners.
+- **Community:** Contribute actively to the CoP, mentor peers, and propose improvements.
+- **Cloud & AWS:** Undertake the Academy's AWS Cloud Practitioner training. **AWS Cloud Practitioner certification is required for promotion to L4.**
 
-| Area | Detailed criteria | Product relevance |
-| --- | --- | --- |
-| Role focus | [Independent scope ownership](./Backend_Java_Career_Path_Chapter.md#l3-role-focus) | Owns regular work end to end. |
-| Java and Spring | [Production readiness and reusable patterns](./Backend_Java_Career_Path_Chapter.md#l3-java-and-spring) | Produces maintainable services. |
-| Concurrency and performance | [Safe concurrency and runtime analysis](./Backend_Java_Career_Path_Chapter.md#l3-concurrency-and-performance) | Explains latency and throughput implications. |
-| Engineering and security | [Design, testability, and OAuth2/JWT](./Backend_Java_Career_Path_Chapter.md#l3-engineering-and-security) | Connects implementation choices with quality and access control. |
-| APIs and testing | [Contracts, E2E, ArchUnit, and Karate](./Backend_Java_Career_Path_Chapter.md#l3-apis-and-testing) | Protects behaviour across integration boundaries. |
-| Architecture and integration | [DDD and event-driven flows](./Backend_Java_Career_Path_Chapter.md#l3-architecture-and-integration) | Keeps business and integration responsibilities clear. |
-| Data and resilience | [SQL, locking, retries, and consistency](./Backend_Java_Career_Path_Chapter.md#l3-data-resilience-and-ai-literacy) | Anticipates failure and data-integrity risks. |
+## Soft skills
 
-## Evidence and progression
+| Competency | Observable indicators |
+| --- | --- |
+| Communication | Clearly explains technical decisions to Tech Leads and less experienced developers; communicates precisely in standups, retrospectives, and documentation. |
+| Pressure Tolerance | Maintains quality and communication during critical sprints or scope changes; does not let pressure degrade work. |
+| Flexibility | Adapts solutions when requirements change and accepts priority changes without prolonged blockage or friction. |
+| Sense of Urgency | Prioritises correctly, identifies blockers, handles them first, and escalates without delay when needed. |
 
-Review independent changes, design explanations, contract or E2E evidence, and examples of
-quality improvement shared with others. The [L3 gate and L3-to-L4 evidence](./Backend_Java_Career_Path_Chapter.md#l3-promotion-gate)
-call for ownership, sound decisions, quality, and active community contribution.
+## Promotion gate: L3 → L4
 
-Technical influence should be visible in outcomes: better boundaries, clearer quality evidence,
-or peers who can apply an improvement. Suggested evidence is not an extra scoring system; the
-source criteria and technical calibration govern progression.
+Independent ownership; sound architecture and data decisions; contract, E2E, and performance quality; active community contribution; **AWS Cloud Practitioner certification**. Promotion criteria require 80% of hard skills demonstrated and 100% of soft skills either demonstrated or in progress, with none not observed.
 
-## References
+Evidence should show ownership of Backend scope, architecture and quality improvement, mentoring, and CoP contribution.
 
-[English source chapter](./Backend_Java_Career_Path_Chapter.md)
+[Detailed framework and cross-cutting expectations](./Backend_Java_Career_Path_Chapter.md) · [Next level: L4](./l4-ssr-advanced.md)

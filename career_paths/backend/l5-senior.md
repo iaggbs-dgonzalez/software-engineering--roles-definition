@@ -1,59 +1,39 @@
 # Backend Developer · L5 Senior
 
-[Academy index](../README.md) · [Backend overview](./README.md) ·
-[Previous level](./l4-ssr-advanced.md)
+[Academy index](../README.md) · [Backend overview](./README.md) · [Previous level: L4](./l4-ssr-advanced.md) · [Career-path chapter](./Backend_Java_Career_Path_Chapter.md)
 
-## Purpose
+## Purpose and focus
 
-Describe sustained Senior Backend impact across products and suppliers, and help product
-stakeholders distinguish organisational capability growth from individual expert delivery.
+Set Backend standards, shape capability growth, and act as a reference across products and suppliers. Senior impact should improve consistency, compatibility, security, and maintainability while allowing informed product-specific trade-offs.
 
-## Audience
-
-Product Owner, Product Manager, Delivery Lead, and Technical Lead. Backend Developer, Coach, and
-Mentor use the linked standards and criteria for technical calibration.
-
-## Overview
-
-L5 sets Backend standards, shapes capability growth, and acts as a reference across products and
-suppliers. The expected impact extends beyond one squad: standards should improve consistency,
-compatibility, security, and maintainability while allowing informed product-specific trade-offs.
+**Minimum time in level:** Not specified.
 
 ## Product-team context
 
-A representative contribution could align API compatibility or persistence practices across
-products so teams can evolve safely without repeated integration failures. Stakeholders should
-understand the problem being solved, the cost of adoption, and the consequences of exceptions.
-A standard that exists only as a document does not establish cross-team impact.
+A representative contribution could align API compatibility or persistence practices across products so teams can evolve safely without repeated integration failures. Stakeholders should understand the problem, adoption cost, and consequences of exceptions. A standard that exists only as a document does not establish cross-team impact.
 
-The Senior should raise capability through guidance, mentoring, and supplier alignment rather
-than become an approval bottleneck. Responsible AI use, cloud judgement, and testing strategy
-belong within this wider decision model; introducing tools without assessed value or governance
-does not demonstrate leadership.
+## Technical criteria
 
-## Technical criteria and their delivery relevance
+- **Java & Spring:** Define Java/Spring standards, guide platform evolution, and make performance and maintainability trade-offs.
+- **APIs & Testing:** Own API governance and compatibility; define testing strategy and quality criteria; avoid fragile or low-value automation.
+- **Concurrency & Performance:** Define performance principles; guide capacity and scalability decisions; mentor teams in safe concurrency.
+- **Engineering & Security:** Define engineering and security standards, align teams and suppliers, and raise Backend capability.
+- **Data, Resilience & AI Literacy:** Define persistence and resilience standards; guide event and API schema evolution; set responsible practices for agents, RPI, prompts, MCP, RAG, skills, and tools.
+- **Architecture & Integration:** Set architecture direction, align patterns across domains, and review long-term evolution and technical risk.
+- **AWS & Cloud:** Hold AWS Cloud Practitioner certification; configure complex architectures involving VPCs, Fargate, and EventBridge; understand and use Terraform.
 
-| Area | Detailed criteria | Product relevance |
-| --- | --- | --- |
-| Role focus | [Standards and capability growth](./Backend_Java_Career_Path_Chapter.md#l5-role-focus) | Improves outcomes across products and suppliers. |
-| Java and Spring | [Standards and platform evolution](./Backend_Java_Career_Path_Chapter.md#l5-java-and-spring) | Balances maintainability and performance over time. |
-| Concurrency and performance | [Principles, capacity, and scalability](./Backend_Java_Career_Path_Chapter.md#l5-concurrency-and-performance) | Guides sustainable service evolution. |
-| Engineering and security | [Cross-team engineering standards](./Backend_Java_Career_Path_Chapter.md#l5-engineering-and-security) | Aligns delivery and security expectations. |
-| APIs and testing | [Governance, compatibility, and testing strategy](./Backend_Java_Career_Path_Chapter.md#l5-apis-and-testing) | Prevents fragile integration and low-value automation. |
-| Architecture and integration | [Direction and long-term risk](./Backend_Java_Career_Path_Chapter.md#l5-architecture-and-integration) | Aligns patterns without losing product context. |
-| Data, resilience, and AI | [Evolution and responsible-use standards](./Backend_Java_Career_Path_Chapter.md#l5-data-resilience-and-ai-literacy) | Sets consistent safeguards for change. |
+## Soft skills
 
-## Evidence and calibration
+| Competency | Observable indicators |
+| --- | --- |
+| Responsibility | Owns consequences of technical decisions, raises issues before they become urgent, and takes end-to-end ownership of the product or area led. |
+| Conflict Resolution | Facilitates technical disagreements into documented, consensual decisions and mediates opposing positions with sound judgement. |
+| Coaching | Creates and actively follows a growth plan for at least one team developer; transfers knowledge in a structured way. |
 
-Useful evidence includes adoption of standards across teams, reasoned handling of exceptions,
-supplier alignment, and peers who can make better decisions without direct intervention.
-Review sustained outcomes alongside technical validation; title, tenure, or visibility alone
-cannot establish this level.
+## Promotion gate and calibration
 
-The [L5 gate](./Backend_Java_Career_Path_Chapter.md#l5-promotion-gate) identifies cross-team
-reference status, alignment, standards, capability growth, and responsible AI literacy.
-The supplied Academy material does not define progression to L6.
+Backend reference; cross-team and supplier alignment; standards and capability growth; responsible AI literacy. The source marks L5 status as **work in progress, pending final calibration with Tech Leads and the client**. Confirm formal promotion decisions with the relevant leadership; do not treat this page as a final calibration approval.
 
-## References
+The general criteria are 80% of hard skills demonstrated and 100% of soft skills either demonstrated or in progress, with none not observed. Assess sustained impact and outcomes, not title, tenure, or visibility alone.
 
-[English source chapter](./Backend_Java_Career_Path_Chapter.md)
+[Detailed framework and cross-cutting expectations](./Backend_Java_Career_Path_Chapter.md) · [Backend overview](./README.md)

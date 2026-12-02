@@ -1,59 +1,40 @@
 # Backend Developer · L2 Jr Advanced
 
-[Academy index](../README.md) · [Backend overview](./README.md) ·
-[Previous level](./l1-junior.md) · [Next level](./l3-semi-senior.md)
+[Academy index](../README.md) · [Backend overview](./README.md) · [Previous level: L1](./l1-junior.md) · [Career-path chapter](./Backend_Java_Career_Path_Chapter.md) · [Next level: L3](./l3-semi-senior.md)
 
-## Purpose
+## Purpose and focus
 
-Explain how L2 contributes to recurring Backend work and what product stakeholders should observe
-as the Developer moves from foundational learning towards independent delivery.
+Deliver standard Backend work, use Spring Boot with limited guidance, and participate actively in reviews. L2 should connect familiar implementation steps into a coherent delivery while seeking help for unfamiliar or higher-risk decisions.
 
-## Audience
-
-Product Owner, Product Manager, Delivery Lead, and Technical Lead. Backend Developer, Coach, and
-Mentor use the linked criteria for technical review.
-
-## Overview
-
-L2 delivers standard Backend work with limited guidance and participates actively in reviews.
-The expectation is greater consistency with established patterns, not ownership of complex
-architecture decisions. Support remains important when requirements or implementation choices
-fall outside familiar situations.
+**Minimum time in level:** 12 months. This is necessary, not sufficient, for promotion.
 
 ## Product-team context
 
-For example, the Developer might implement a familiar API change including validation, standard
-error responses, integration tests, and a database migration reviewed by a more experienced peer.
-The important distinction from L1 is the ability to connect those activities into a coherent
-delivery rather than wait for instructions at every step.
+A representative task could be a familiar API change with validation, standard error responses, integration tests, and a database migration reviewed by a more experienced peer. Stakeholders should see early risk communication and an understanding of the effects on API consumers and data.
 
-Stakeholders should see earlier risk communication, more useful questions, and a clearer account
-of how the change affects callers and data. A working endpoint without adequate tests or migration
-considerations is not equivalent to a complete, reliable delivery.
+## Technical criteria
 
-## Technical criteria and their delivery relevance
+- **Java & Spring:** Streams and functional style; configuration, profiles, and Maven; validation, JSON, and Actuator fundamentals.
+- **APIs & Testing:** OpenAPI/Swagger and integration tests; API validation and standard errors; use patterns with guidance.
+- **Concurrency & Performance:** Use basic concurrency constructs; understand blocking operations; identify obvious bottlenecks.
+- **Engineering & Security:** Apply SOLID and patterns; understand OWASP basics (SQL injection, XSS, CSRF); communicate risks early.
+- **Data, Resilience & AI Literacy:** Transactions, indexes, normalisation, and N+1; use Flyway and feature flags; understand RAG, MCP, and skills.
+- **Architecture & Integration:** Apply hexagonal and vertical-slice fundamentals; use `RestClient` or Feign with guidance; learn DDD vocabulary.
+- **Cloud & Delivery:** Use standard CI/CD with GitHub Actions; begin using approved AWS services with guidance.
 
-| Area | Detailed criteria | Product relevance |
-| --- | --- | --- |
-| Role focus | [Standard delivery and reviews](./Backend_Java_Career_Path_Chapter.md#l2-role-focus) | Recurring work needs less guidance. |
-| Java and Spring | [Configuration, validation, and tooling](./Backend_Java_Career_Path_Chapter.md#l2-java-and-spring) | Fits changes into the existing application. |
-| Concurrency and performance | [Blocking and bottleneck basics](./Backend_Java_Career_Path_Chapter.md#l2-concurrency-and-performance) | Recognises obvious execution risks. |
-| Engineering and security | [SOLID, patterns, and OWASP basics](./Backend_Java_Career_Path_Chapter.md#l2-engineering-and-security) | Surfaces design and security concerns early. |
-| APIs and testing | [API documentation and integration tests](./Backend_Java_Career_Path_Chapter.md#l2-apis-and-testing) | Makes behaviour understandable to consumers. |
-| Architecture and integration | [Hexagonal, vertical-slice, and client basics](./Backend_Java_Career_Path_Chapter.md#l2-architecture-and-integration) | Applies agreed boundaries with guidance. |
-| Data and AI literacy | [Transactions, Flyway, and AI concepts](./Backend_Java_Career_Path_Chapter.md#l2-data-resilience-and-ai-literacy) | Connects application changes with persistence needs. |
+## Soft skills
 
-## Evidence and progression
+| Competency | Observable indicators |
+| --- | --- |
+| Goal Oriented | Understands each task's purpose and focuses execution on its outcome, not just completing steps. |
+| Problem Solving | Investigates before escalating, proposes at least one solution when asking for help, and tries alternatives before becoming blocked. |
+| Analytical | Breaks complex problems into manageable parts, reads others' code critically, and identifies patterns. |
+| Documentary | Writes understandable READMEs, relevant comments, and clear PR descriptions; documents technical decisions. |
 
-Useful evidence includes consistently delivered standard changes, integration tests, reviewed
-migrations, and early discussion of data or security risks. Review whether limited supervision was
-sufficient and whether the person understood the work, rather than counting completed stories.
+## Promotion gate: L2 → L3
 
-The [L2 gate and L2-to-L3 evidence](./Backend_Java_Career_Path_Chapter.md#l2-promotion-gate)
-identify independent stories, API/data quality, and standard CI/CD and security practices as
-progression evidence. Product observations should be combined with technical validation.
+Consistent delivery; standard APIs, JPA, Flyway, and CI/CD; basic risk and security awareness; limited supervision. Promotion criteria require 80% of hard skills demonstrated and 100% of soft skills either demonstrated or in progress, with none not observed.
 
-## References
+Evidence includes independent stories, API/data quality, standard CI/CD, and security practices. Review quality and autonomy in real work, not ticket count alone.
 
-[English source chapter](./Backend_Java_Career_Path_Chapter.md) ·
-[Original presentation](./Backend_Java_Career_Path_-_Globant.pdf)
+[Detailed framework and cross-cutting expectations](./Backend_Java_Career_Path_Chapter.md) · [Next level: L3](./l3-semi-senior.md)
