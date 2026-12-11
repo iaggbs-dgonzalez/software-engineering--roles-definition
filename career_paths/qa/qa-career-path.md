@@ -34,13 +34,13 @@ merged into this matrix.
 
 ## Levels
 
-| Level | Name | Reference |
-|---|---|---|
-| L1 | Junior | 0-12 months |
-| L2 | Jr Advance | 12-24 months |
-| L3 | Semi Senior | 24-42 months |
-| L4 | SSR Advance | 42-60 months |
-| L5 | Senior | 60+ months |
+| Level | Name | 
+|---|---|
+| L1 | Junior | 
+| L2 | Jr Advance | 
+| L3 | Semi Senior | 
+| L4 | SSR Advance | 
+| L5 | Senior | 
 
 ## Proficiency scale
 
