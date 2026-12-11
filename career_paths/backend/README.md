@@ -27,12 +27,12 @@ Promotion is based on demonstrated impact, not tenure alone. The minimum time in
 
 ## Seniority pages
 
-| Level | Minimum time in level | Detail |
-| --- | --- | --- |
-| L1 · Junior | 12 months | [Criteria and product context](./l1-junior.md) |
-| L2 · Jr Advanced | 12 months | [Criteria and product context](./l2-jr-advanced.md) |
-| L3 · Semi-Senior | 18 months | [Criteria and product context](./l3-semi-senior.md) |
-| L4 · SSR Advanced | 18 months | [Criteria and product context](./l4-ssr-advanced.md) |
-| L5 · Senior | — | [Criteria and product context](./l5-senior.md) |
+| Level |  Detail |
+| --- |  --- |
+| L1 · Junior | [Criteria and product context](./l1-junior.md) |
+| L2 · Jr Advanced | [Criteria and product context](./l2-jr-advanced.md) |
+| L3 · Semi-Senior | [Criteria and product context](./l3-semi-senior.md) |
+| L4 · SSR Advanced | [Criteria and product context](./l4-ssr-advanced.md) |
+| L5 · Senior | [Criteria and product context](./l5-senior.md) |
 
 [Return to the Academy index](../README.md)
